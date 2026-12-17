@@ -12,7 +12,7 @@
 
 ## 🗺️ Database Schema
 
-![ERD](images/erd.png)
+![ERD](ERD_ClassicModels.png)
 
 The database contains customers, orders, order details, products, product lines, payments, employees and offices.
 
@@ -55,11 +55,10 @@ The database contains customers, orders, order details, products, product lines,
 ```
 sql-classicmodels-practice/
 ├── README.md
-├── SQL_Magic.ipynb      # the notebook with queries and results
-├── SQL_Magic.pdf        # PDF version for quick viewing
-├── solutions.sql        # all queries in one file
-└── images/
-    └── erd.png          # database relationships
+├── SQL_ClassicModels.ipynb      # the notebook with queries and results
+├── SQL_ClassicModels.pdf        # PDF version for quick viewing
+├── Solutions_SQL_ClassicModels.sql        # all queries in one file
+└── ERD_ClassicModels.png          # database relationships
 ```
 
 ---
