@@ -70,7 +70,7 @@ sql-classicmodels-practice/
    ```bash
    pip install ipython-sql sqlalchemy pyodbc
    ```
-3. Open `SQL_Magic.ipynb` and replace the connection string in the first cells with your own server name.
+3. Open `SQL_ClassicModels.ipynb` and replace the connection string in the first cells with your own server name.
 4. Run the notebook.
 
 > 📝 For readability, long results are limited to the first 10 rows in the notebook.
